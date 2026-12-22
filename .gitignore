@@ -1,0 +1,29 @@
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Secrets and local environment
+.env
+.env.*
+
+# Rust
+/target/
+**/target/
+
+# .NET / C#
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Proprietary Slay the Spire 2 game files (never commit)
+sts2.dll
+GodotSharp.dll
+*.pck
+
+# Node
+node_modules/
